@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SOLE MATE — sneakers and everyday footwear.">
+  <title>SOLE MATE — Find Your Stride</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">FREE SHIPPING ON ORDERS OVER $100 <span>✦</span> NEW DROP JUST LANDED</div>
+  <header class="site-header">
+    <a class="logo" href="#">SOLE<span>MATE.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#shop">Shop</a><a href="#featured">Featured</a><a href="#about">Our story</a>
+    </nav>
+    <button class="cart-button" id="cartButton" aria-label="Open shopping cart">Bag <span id="cartCount">0</span> <b>↗</b></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">STEP INTO SOMETHING BETTER</p>
+        <h1>Find your<br><em>own stride.</em></h1>
+        <p class="hero-description">Everyday sneakers. Uncommon energy. Find the pair that moves with you.</p>
+        <a class="button button-dark" href="#shop">Explore collection <span>↗</span></a>
+        <div class="hero-note"><strong>01 / 04</strong><span>MADE FOR THE EVERYDAY</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-orbit"></div>
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=90" alt="Red athletic sneaker">
+        <div class="hero-sticker">MOVE<br>YOUR<br>WAY ✳</div>
+        <span class="hero-caption">THE EVERYDAY RUNNER — 2026</span>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Store highlights"><div>GOOD SHOES. GOOD MOOD. ✳ &nbsp; BUILT TO MOVE. ✳ &nbsp; FIND YOUR EVERYDAY PAIR. ✳ &nbsp; GOOD SHOES. GOOD MOOD. ✳ &nbsp;</div></section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE LINEUP / 2026</p><h2>Fresh from the <em>ground up.</em></h2></div>
+        <p>Thoughtful design. All-day comfort.<br>Your next favourite pair is right here.</p>
+      </div>
+      <div class="shop-toolbar">
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="All">All shoes <span>06</span></button>
+          <button class="filter" data-filter="Lifestyle">Lifestyle</button>
+          <button class="filter" data-filter="Running">Running</button>
+          <button class="filter" data-filter="Classic">Classics</button>
+        </div>
+        <label class="sort-label">SORT BY
+          <select id="sortSelect"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select>
+        </label>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="feature-banner" id="featured">
+      <div class="feature-image"><img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1200&q=85" alt="Minimal white sneaker"></div>
+      <div class="feature-copy"><p class="eyebrow">THE DAILY ROTATION</p><h2>One good pair.<br><em>A thousand places.</em></h2><p>From early starts to late nights, meet the shoes that keep up with every version of you.</p><a href="#shop" class="text-link">SHOP THE EDIT <span>↗</span></a></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <p class="eyebrow">A LITTLE ABOUT US</p><h2>Less noise.<br><em>More miles.</em></h2>
+      <p>SOLE MATE is a concept sneaker store built around one simple idea: the right shoes make every day feel like a fresh start.</p>
+      <div class="about-stats"><div><strong>06</strong><span>CURATED STYLES</span></div><div><strong>01</strong><span>GOOD EVERYDAY</span></div><div><strong>∞</strong><span>PLACES TO GO</span></div></div>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#">SOLE<span>MATE.</span></a><p>Find your stride. © 2026 SOLE MATE</p><a href="#top">BACK TO TOP ↑</a></footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-head"><h2>Your bag <span id="drawerCount">(0)</span></h2><button id="closeCart" aria-label="Close cart">✕</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">Your bag is taking a breather.</p></div>
+    <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">$0.00</strong></div><p>Shipping and taxes calculated at checkout.</p><button class="button button-dark checkout" id="checkoutButton">Checkout <span>↗</span></button></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
